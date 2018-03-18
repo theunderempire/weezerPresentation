@@ -77,8 +77,9 @@ export class PlanetsComponent implements OnInit {
                 'Shout-outs to everyone',
                 'Completed 12 stories in Weezer',
                 '4 stories delayed',
+                'Getting a new team member!',
                 'Committed to 15 stories for Yes',
-                'Getting a new team member!'
+                'Prioritizing VLE/Fees and Tax Service'
             ]
         );
 
