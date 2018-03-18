@@ -18,7 +18,7 @@ export class PlanetsComponent implements OnInit {
 
     makePlanets() {
         const vle = new Planet(
-            new Location(0, 200),
+            new Location(0, 400),
             'VLE',
             'assets/vle.png',
             [
@@ -70,15 +70,19 @@ export class PlanetsComponent implements OnInit {
         );
 
         const sanl = new Planet(
-            new Location(200, 100),
+            new Location(0, 100),
             'SaNL',
             'assets/ufo.png',
             [
-                'Completed 12 stories'
+                'Shout-outs to everyone',
+                'Completed 12 stories in Weezer',
+                '4 stories delayed',
+                'Committed to 15 stories for Yes',
+                'Getting a new team member!'
             ]
         );
 
-        this.planets = [vle, lenderPrice, jsonSchema, einstein, sanl];
+        this.planets = [sanl, vle, lenderPrice, jsonSchema, einstein];
     }
 
     selectPlanet(planet: Planet) {

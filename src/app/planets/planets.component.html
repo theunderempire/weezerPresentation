@@ -1,10 +1,11 @@
 <div class="planets">
   <div
     class="planet"
-    *ngFor="let planet of planets"
+    *ngFor="let planet of planets; let i = index"
     [ngStyle]="{
       'left': planet.location.x + 'px',
-      'top': planet.location.y + 'px'
+      'top': planet.location.y + 'px',
+      'z-index': i
       }"
     [ngClass]="{'hidden': !planet.selected && !planet.displayed}">
     <span
