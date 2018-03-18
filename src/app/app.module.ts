@@ -3,11 +3,15 @@ import { NgModule } from '@angular/core';
 
 
 import { AppComponent } from './app.component';
+import { StarsComponent } from './stars/stars.component';
+import { PlanetsComponent } from './planets/planets.component';
 
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    StarsComponent,
+    PlanetsComponent
   ],
   imports: [
     BrowserModule
