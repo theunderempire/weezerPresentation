@@ -9,8 +9,8 @@ import {Star} from '../star';
 })
 export class StarsComponent implements OnInit {
     numStars = 200;
-    screenWidth = 1440;
-    screenHeight = 1000;
+    screenWidth = 1900;
+    screenHeight = 1500;
 
     stars: Star[];
 
